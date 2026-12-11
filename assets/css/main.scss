@@ -204,8 +204,6 @@ body.research-page {
     url("{{ '/assets/images/wb.png' | relative_url }}");
 }
 
-.home-page .masthead,
-.home-page .greedy-nav,
 .research-page .masthead,
 .research-page .greedy-nav {
   -webkit-backdrop-filter: none;
@@ -287,6 +285,7 @@ body.research-page {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  min-width: 44px;
   font-weight: 600;
 }
 
@@ -360,9 +359,16 @@ body.research-page {
   }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 480px) {
   .home-links ul {
     display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 0.65rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .home-links ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -393,8 +399,10 @@ body.research-page {
   .visible-links a {
     justify-content: center;
     min-inline-size: 44px;
-    margin-inline: 0;
+    margin-inline: 0 0.85rem;
   }
+
+  .visible-links li:last-child a { margin-inline-end: 0; }
 
   a:hover {
     color: $link-color;

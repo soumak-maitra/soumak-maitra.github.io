@@ -2,6 +2,7 @@
 title: "Soumak Maitra"
 layout: default
 classes: home-page
+hide_masthead: true
 permalink: /
 description: "Soumak Maitra studies large-scale structure, cosmic reionization, and the intergalactic medium at the Tata Institute of Fundamental Research."
 header:
@@ -20,12 +21,11 @@ header:
 
     <p class="home-intro">I study large-scale structure, cosmic reionization, and the intergalactic medium. I reconstruct reionization from galaxy tracers and map dark matter from the Lyman-α forest.</p>
 
-    <nav class="home-links" aria-label="Research, code and contact">
+    <nav id="site-nav" class="home-links" aria-label="Primary" tabindex="-1">
       <ul>
-        <li><a href="{{ '/research/' | relative_url }}">Research</a></li>
-        <li><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
-        <li><a href="https://github.com/soumak-maitra">GitHub</a></li>
-        <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+        {% for link in site.data.navigation.main %}
+          <li><a href="{{ link.url | relative_url }}">{{ link.title | escape }}</a></li>
+        {% endfor %}
       </ul>
     </nav>
 
