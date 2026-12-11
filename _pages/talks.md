@@ -22,4 +22,4 @@ author_profile: true
 - **"Higher-order clustering statistics using Lyman-α forest"**  
   *TIFR*, Mumbai — Jan 2021
 
-(See CV for full list of earlier workshops and schools)
+See my [CV]({{ '/assets/my_resume.pdf' | relative_url }}) for additional talks and workshops.

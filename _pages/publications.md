@@ -7,10 +7,15 @@ author_profile: true
 
 Here are some selected publications. For the full list, visit my [NASA/ADS library](https://ui.adsabs.harvard.edu/public-libraries/iXxQkSBNRyqX3YxHeLm5JQ).
 
+### 2026
+- **Fast and accurate large-volume Lyman-α forest mocks with three-dimensional U-Net trained on IllustrisTNG and FLAMINGO**<br>
+  Arya, Maitra & Alam, submitted to *JCAP*<br>
+  [[arXiv](https://arxiv.org/abs/2611.27151)]
+
 ### 2025
 - **The Lyman-α emitter bispectrum as a probe of reionization morphology**  
-  Maitra et al., submitted to *MNRAS*  
-  [[arXiv](https://arxiv.org/abs/2505.17188)]
+  Maitra et al., *MNRAS*, 542, 486–507<br>
+  [[DOI](https://doi.org/10.1093/mnras/staf1262)] [[arXiv](https://arxiv.org/abs/2505.17188)]
 
 ### 2024
 - **Parameter estimation from Lyα forest in Fourier space using IMNN**  

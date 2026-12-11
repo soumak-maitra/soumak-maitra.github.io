@@ -1,9 +1,10 @@
 remote_theme: "mmistakes/minimal-mistakes@4.24.0"
 minimal_mistakes_skin: "dark"
 
-title: ""  # This removes "Soumak Maitra" from the top nav bar
+title: "Soumak Maitra"
 title_separator: "-"
-name: ""   # Also blank to avoid default fallback
+name: "Soumak Maitra"
+copyright: "Soumak Maitra"
 description: "Postdoctoral researcher in cosmology and astrophysics, exploring reionization, large-scale structure, and ML applications in the Universe"
 url: "https://soumak-maitra.github.io"
 baseurl: ""  # Required for GitHub user site
@@ -91,6 +92,8 @@ nav:
     url: /publications/
   - title: "Talks"
     url: /talks/
+  - title: "CV"
+    url: /assets/my_resume.pdf
   - title: "Github"
     url: /github/
   - title: "Contact"
