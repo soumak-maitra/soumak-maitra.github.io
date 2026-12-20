@@ -24,7 +24,9 @@ body.academic-site {
   display: flex;
   min-height: 100vh;
   flex-direction: column;
-  background: var(--canvas);
+  background:
+    linear-gradient(#101923cc, #101923cc),
+    var(--canvas) url("{{ '/assets/images/wb-mobile.webp' | relative_url }}") center / cover no-repeat fixed;
   color: var(--ink);
   font-family: system-ui, sans-serif;
   font-size: 1.0625rem;
@@ -176,9 +178,7 @@ body.academic-site {
     padding: clamp(1rem, 2.7vw, 1.75rem);
     border: 1px solid var(--line);
     border-radius: .65rem;
-    background:
-      linear-gradient(180deg, #10192355, #101923 92%),
-      url("{{ '/assets/images/wb-mobile.webp' | relative_url }}") 52% 12% / cover;
+    background: var(--canvas);
     text-align: center;
 
     img {
