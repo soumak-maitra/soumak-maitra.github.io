@@ -1,0 +1,232 @@
+# Add one record per work. Keep both links on the same record when a preprint is published.
+# Use the journal issue date for articles and the first posting date for preprints.
+# Keep sort_date quoted as YYYY, YYYY-MM, or YYYY-MM-DD, with verified precision.
+# Keep IDs stable because the Research page links to them.
+
+- id: torrch-thesan
+  sort_date: "2026-12-17"
+  type: Preprint
+  title: "Cross-Simulation Generalisation of Galaxy-Based Reconstruction of the Patchy Distribution of Neutral Hydrogen during Reionization"
+  authors:
+    - Soumak Maitra
+    - Girish Kulkarni
+    - Vipul Arora
+    - Matteo Viel
+    - James S. Bolton
+    - Martin G. Haehnelt
+    - Laura Keating
+  arxiv: "2612.28877"
+
+- id: forest-mocks
+  sort_date: "2026-11-20"
+  type: Preprint
+  title: "Fast and accurate large-volume Lyman-α forest mocks with three-dimensional U-Net trained on IllustrisTNG and FLAMINGO"
+  authors:
+    - Bhaskar Arya
+    - Soumak Maitra
+    - Shadab Alam
+  arxiv: "2611.27151"
+
+- id: forest-without-trees
+  sort_date: "2026-07-16"
+  type: Preprint
+  title: "Forest without Trees is still Fruitful: Constraints on the thermal state of the neutral IGM at z ≈ 5.6 with the 21-cm forest power spectrum"
+  authors:
+    - Tomáš Šoltinský
+    - Arnab Chakraborty
+    - Girish Kulkarni
+    - Matteo Viel
+    - Cathryn M. Trott
+    - Rashmi Sagar
+    - Nithyanandan Thyagarajan
+    - James S. Bolton
+    - Benedetta Ciardi
+    - Emma V. Ryan-Weber
+    - Soumak Maitra
+    - Abhirup Datta
+    - Nirupam Roy
+  arxiv: "2607.15341"
+
+- id: deepchart
+  sort_date: "2026-06"
+  type: Peer-reviewed article
+  title: "DeepCHART: Mapping the 3D dark matter density field from Lyα forest surveys using deep learning"
+  authors:
+    - Soumak Maitra
+    - Matteo Viel
+    - Girish Kulkarni
+  venue: "MNRAS 549(2), stag851"
+  doi: 10.1093/mnras/stag851
+  arxiv: "2507.00135"
+
+- id: neutral-igm-inference
+  sort_date: "2026-03"
+  type: Peer-reviewed article
+  title: "Efficient neutral-IGM inference from noisy 21-cm forest spectra with latent-space U-Net encoding and xgboost"
+  authors:
+    - Sameer K. Patil
+    - Tomáš Šoltinský
+    - Soumak Maitra
+    - Girish Kulkarni
+  venue: "MNRAS 546(4), stag236"
+  doi: 10.1093/mnras/stag236
+  arxiv: "2507.11611"
+
+- id: torrch
+  sort_date: "2026-01-22"
+  type: Preprint
+  title: "TORRCH: Tomographic reconstruction of the reionization of cosmic hydrogen with Lyα emitters and non-Lyα-selected galaxies"
+  authors:
+    - Soumak Maitra
+    - Girish Kulkarni
+    - Vipul Arora
+    - Matteo Viel
+    - Shikhar Asthana
+    - James S. Bolton
+    - Martin G. Haehnelt
+    - Laura Keating
+  arxiv: "2601.16263"
+
+- id: emitter-bispectrum
+  sort_date: "2025-09"
+  type: Peer-reviewed article
+  title: "The Lyman α emitter bispectrum as a probe of reionization morphology"
+  authors:
+    - Soumak Maitra
+    - Girish Kulkarni
+    - Shikhar Asthana
+    - James S. Bolton
+    - Martin G. Haehnelt
+    - Laura Keating
+  venue: "MNRAS 542(1), 486–507"
+  doi: 10.1093/mnras/staf1262
+  arxiv: "2505.17188"
+
+- id: imnn
+  sort_date: "2024-10"
+  type: Peer-reviewed article
+  title: "Parameter estimation from the Lyα forest in the Fourier space using an information-maximizing neural network"
+  authors:
+    - Soumak Maitra
+    - Stefano Cristiani
+    - Matteo Viel
+    - Roberto Trotta
+    - Guido Cupani
+  venue: "Astronomy & Astrophysics 690, A154"
+  doi: 10.1051/0004-6361/202450259
+  ads: https://ui.adsabs.harvard.edu/abs/2024A%26A...690A.154M
+  arxiv: "2404.04327"
+
+- id: ovi-clustering
+  sort_date: "2024-05"
+  type: Peer-reviewed article
+  title: "Role of ionizing background and galactic feedback in the redshift space clustering of O VI absorbers in hydrodynamical simulations"
+  authors:
+    - Soumak Maitra
+    - Sukanya Mallik
+    - Raghunathan Srianand
+  venue: "MNRAS 530(3), 3013–3019"
+  doi: 10.1093/mnras/stae928
+  arxiv: "2311.03444"
+
+- id: higher-order-clustering
+  sort_date: "2023-12"
+  type: Proceedings
+  title: "Higher order clustering of Lyα forest"
+  authors:
+    - Soumak Maitra
+  venue: "Memorie della Società Astronomica Italiana 94(2), 247–250"
+  published_url: https://www.memsait.it/volumi/Volume-94-n2-2023/2023MmSAI..2..247M.pdf
+  arxiv: "2312.15761"
+
+- id: metal-absorbers
+  sort_date: "2023-08"
+  type: Peer-reviewed article
+  title: "Role of ionizing background on the statistics of metal absorbers in hydrodynamical simulations"
+  authors:
+    - Sukanya Mallik
+    - Raghunathan Srianand
+    - Soumak Maitra
+    - Prakash Gaikwad
+    - Nishikanta Khandai
+  venue: "MNRAS 523(2), 2296–2316"
+  doi: 10.1093/mnras/stad1550
+  arxiv: "2301.10788"
+
+- id: qubrics
+  sort_date: "2023-06"
+  type: Peer-reviewed article
+  title: "Spectroscopy of QUBRICS quasar candidates: 1672 new redshifts and a golden sample for the Sandage test of the redshift drift"
+  authors:
+    - Stefano Cristiani
+    - Matteo Porru
+    - Francesco Guarneri
+    - Giorgio Calderone
+    - Konstantina Boutsia
+    - Andrea Grazian
+    - Guido Cupani
+    - Valentina D’Odorico
+    - Fabio Fontanot
+    - Carlos J. A. P. Martins
+    - Catarina M. J. Marques
+    - Soumak Maitra
+    - Andrea Trost
+  venue: "MNRAS 522(2), 2019–2028"
+  doi: 10.1093/mnras/stad1007
+  arxiv: "2304.00362"
+
+- id: low-redshift-clustering
+  sort_date: "2022-01"
+  type: Peer-reviewed article
+  title: "Redshift space three-point correlation function of IGM at z < 0.48"
+  authors:
+    - Soumak Maitra
+    - Raghunathan Srianand
+    - Prakash Gaikwad
+    - Nishikanta Khandai
+  venue: "MNRAS 509(3), 4585–4607"
+  doi: 10.1093/mnras/stab3308
+  arxiv: "2012.05926"
+
+- id: redshift-evolution
+  sort_date: "2022-01"
+  type: Peer-reviewed article
+  title: "Measurement of redshift-space two- and three-point correlation of Lyα absorbers at 1.7 < z < 3.5: implications on evolution of the physical properties of IGM"
+  authors:
+    - Soumak Maitra
+    - Raghunathan Srianand
+    - Prakash Gaikwad
+  venue: "MNRAS 509(1), 1536–1556"
+  doi: 10.1093/mnras/stab3053
+  arxiv: "2107.05651"
+
+- id: cloud-clustering
+  sort_date: "2020-11"
+  type: Peer-reviewed article
+  title: "Three- and two-point spatial correlations of IGM at z ∼ 2: cloud-based analysis using simulations"
+  authors:
+    - Soumak Maitra
+    - Raghunathan Srianand
+    - Prakash Gaikwad
+    - Tirthankar Roy Choudhury
+    - Aseem Paranjape
+    - Patrick Petitjean
+  venue: "MNRAS 498(4), 6100–6119"
+  doi: 10.1093/mnras/staa2847
+  arxiv: "2005.05346"
+
+- id: quasar-triplets
+  sort_date: "2019-12"
+  type: Peer-reviewed article
+  title: "Three- and two-point spatial correlations of intergalactic medium at z ∼ 2 using projected quasar triplets"
+  authors:
+    - Soumak Maitra
+    - Raghunathan Srianand
+    - Patrick Petitjean
+    - Hadi Rahmani
+    - Prakash Gaikwad
+    - Tirthankar Roy Choudhury
+    - Christophe Pichon
+  venue: "MNRAS 490(3), 3633–3653"
+  doi: 10.1093/mnras/stz2828
+  arxiv: "1907.02086"

@@ -1,55 +1,51 @@
 ---
 title: "Soumak Maitra"
 layout: default
-classes: home-page
-hide_masthead: true
+classes: "academic-site home-page"
 permalink: /
-description: "Soumak Maitra studies large-scale structure, cosmic reionization, and the intergalactic medium at the Tata Institute of Fundamental Research."
+description: "Soumak Maitra uses machine learning, statistical inference, and simulations to study large-scale structure, reionization, and the intergalactic medium."
 header:
-  og_image: /assets/images/wb.png
+  og_image: /assets/images/profile.jpg
 ---
 
-<main id="main" class="home-main">
-  <div class="home-content">
-    <header class="home-identity">
-      <img src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="" width="96" height="96">
-      <div>
-        <h1>Soumak Maitra</h1>
-        <p>Postdoctoral researcher · TIFR, Mumbai</p>
-      </div>
-    </header>
-
-    <p class="home-intro">I study large-scale structure, cosmic reionization, and the intergalactic medium. I reconstruct reionization from galaxy tracers and map dark matter from the Lyman-α forest.</p>
-
-    <nav id="site-nav" class="home-links" aria-label="Primary" tabindex="-1">
-      <ul>
-        {% for link in site.data.navigation.main %}
-          <li><a href="{{ link.url | relative_url }}">{{ link.title | escape }}</a></li>
+<main id="main" class="site-main" tabindex="-1">
+  <header class="profile-intro">
+    <div class="profile-heading">
+      <h1>Soumak Maitra</h1>
+      <p class="profile-role">Postdoctoral researcher in cosmology · TIFR, Mumbai</p>
+    </div>
+    <div class="profile-visual">
+      <img src="{{ '/assets/images/profile-small.webp' | relative_url }}" width="640" height="659" alt="Portrait of Soumak Maitra">
+    </div>
+    <div class="profile-copy">
+      <p class="profile-lead">I use machine learning, statistical inference, and numerical simulations to study large-scale structure, cosmic reionization, and the gas between galaxies.</p>
+      <p>I build neural networks that turn sparse, noisy measurements into three-dimensional maps of dark matter or neutral hydrogen. I also use simulated spectra to estimate physical parameters and use higher-order correlations to study patterns in the intergalactic medium.</p>
+      <p>I work in the Department of Theoretical Physics at the Tata Institute of Fundamental Research (TIFR), Mumbai. I previously held a postdoctoral position at INAF–Osservatorio Astronomico di Trieste and completed my PhD in astrophysics at the Inter-University Centre for Astronomy and Astrophysics (IUCAA), Pune.</p>
+      <ul class="profile-links" role="list" aria-label="Scholarly profiles">
+        {% for link in site.author.links %}
+          <li><a href="{{ link.url | escape }}">{{ link.label | escape }}</a></li>
         {% endfor %}
       </ul>
-    </nav>
+    </div>
+  </header>
 
-    <section class="home-recent" aria-labelledby="recent-heading">
-      <h2 id="recent-heading">Recent</h2>
-      <ul role="list">
-        <li>
-          <time datetime="2026">2026</time>
-          <span><a href="https://arxiv.org/abs/2611.27151">Fast and accurate large-volume Lyman-α forest mocks</a>, a preprint on generating mock spectra with a 3D U-Net.</span>
-        </li>
-        <li>
-          <time datetime="2026-09">September 2026</time>
-          <span>Invited lecture and hands-on sessions on ML for Cosmological Fields at Cosmic Connections II, IMSc, Chennai.</span>
-        </li>
-        <li>
-          <time datetime="2026-09">September 2026</time>
-          <span>Remote talk at ML4ASTRO3 on TORRCH and reionization reconstruction.</span>
-        </li>
-        <li>
-          <time datetime="2026">2026</time>
-          <span><a href="https://arxiv.org/abs/2607.15341">Forest without Trees is still Fruitful</a>, a preprint on the thermal state of the neutral intergalactic medium using the 21-cm forest.</span>
-        </li>
-      </ul>
-      <p><a href="https://ui.adsabs.harvard.edu/public-libraries/iXxQkSBNRyqX3YxHeLm5JQ">Full publication list on NASA ADS</a></p>
-    </section>
-  </div>
+  <section class="home-research" aria-labelledby="home-research-heading">
+    <h2 id="home-research-heading">Research</h2>
+    <ul role="list">
+      <li><a href="{{ '/research/#cosmic-web' | relative_url }}">Mapping the cosmic web</a><p>Reconstructing dark matter and generating synthetic Lyman-α forest spectra for large surveys.</p></li>
+      <li><a href="{{ '/research/#reionization' | relative_url }}">Tracing cosmic reionization</a><p>Mapping neutral hydrogen from galaxy positions and probing its temperature with radio spectra.</p></li>
+      <li><a href="{{ '/research/#inference' | relative_url }}">Inferring the physics of intergalactic gas</a><p>Learning informative summaries of spectra and measuring how absorbers cluster.</p></li>
+    </ul>
+  </section>
+
+  <section class="home-recent" aria-labelledby="recent-heading">
+    <h2 id="recent-heading">Recent updates</h2>
+    <ul role="list">
+      <li><time datetime="2026-12">Dec 2026</time><span><a href="https://arxiv.org/abs/2612.28877">TORRCH cross-simulation study</a>, a preprint testing reionization reconstruction on the independent THESAN simulation.</span></li>
+      <li><time datetime="2026-11">Nov 2026</time><span><a href="https://arxiv.org/abs/2611.27151">Fast and accurate large-volume Lyman-α forest mocks</a>, a preprint on generating mock spectra with a 3D U-Net.</span></li>
+      <li><time datetime="2026-09">Sep 2026</time><span>Invited lecture and hands-on sessions on <a href="https://github.com/soumak-maitra/CC2-ML_for_Cosmological_Fields">ML for Cosmological Fields</a> at Cosmic Connections II, IMSc, Chennai.</span></li>
+      <li><time datetime="2026-09">Sep 2026</time><span><a href="https://indico.ict.inaf.it/event/3460/contributions/27434/">Remote talk on TORRCH and reionization reconstruction</a> at ML4ASTRO3.</span></li>
+      <li><time datetime="2026-07">Jul 2026</time><span><a href="https://arxiv.org/abs/2607.15341">Forest without Trees is still Fruitful</a>, a preprint on using the 21-cm forest to study the thermal state of neutral intergalactic gas.</span></li>
+    </ul>
+  </section>
 </main>

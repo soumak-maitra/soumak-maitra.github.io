@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<main id="main" class="site-main site-main--{{ page.title | slugify }}" tabindex="-1">
+  <header class="page-heading">
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.lead %}<p>{{ page.lead | escape }}</p>{% endif %}
+  </header>
+  {{ content }}
+</main>

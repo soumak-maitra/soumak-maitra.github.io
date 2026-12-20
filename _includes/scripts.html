@@ -3,7 +3,9 @@
     <script src="{{ script | relative_url }}"></script>
   {% endfor %}
 {% else %}
-  <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
+  {% unless page.classes contains 'academic-site' %}
+    <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
+  {% endunless %}
 {% endif %}
 
 {% if site.search == true or page.layout == "search" %}

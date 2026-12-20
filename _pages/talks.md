@@ -1,11 +1,11 @@
 ---
-layout: single
+layout: academic
 title: "Talks & Conferences"
 permalink: /talks/
-author_profile: true
+classes: academic-site
 ---
 
-### Invited and Contributed Talks
+## Selected talks and posters
 
 - **"Parameter estimation from Lyman-α forest in Fourier space using IMNN"**  
   *AI/ML Applications in Astronomy & Astrophysics*, IUCAA, Pune — Jan 2025
@@ -14,7 +14,7 @@ author_profile: true
   *Baryons Beyond Galactic Boundaries*, IUCAA — Dec 2024
 
 - **"Higher-order clustering of the Lyman-α forest"**  
-  *HACK100: Astrophysical Spectroscopy*, Trieste — June 2022
+  *HACK100: Astrophysical Spectroscopy*, Trieste — Jun 2022 · Poster
 
 - **"Clustering statistics of Lyman-α forest beyond 2-point"**  
   *Cosmic Cartography 2022*, Kavli IPMU — Mar 2022

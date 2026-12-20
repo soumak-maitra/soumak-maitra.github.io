@@ -1,43 +1,64 @@
 ---
-layout: single
+layout: academic
 title: "Publications"
+classes: academic-site
 permalink: /publications/
-author_profile: true
+description: "Journal articles, preprints, and conference proceedings by Soumak Maitra and collaborators."
+lead: "Journal articles, preprints, and conference proceedings."
 ---
 
-Here are some selected publications. For the full list, visit my [NASA/ADS library](https://ui.adsabs.harvard.edu/public-libraries/iXxQkSBNRyqX3YxHeLm5JQ).
+{% assign publications = site.data.publications | sort: "sort_date" | reverse %}
+{% assign years = publications | group_by_exp: "paper", "paper.sort_date | slice: 0, 4" %}
+{% assign ads_profile = site.author.links | where: "label", "NASA ADS" | first %}
 
-### 2026
-- **Fast and accurate large-volume Lyman-α forest mocks with three-dimensional U-Net trained on IllustrisTNG and FLAMINGO**<br>
-  Arya, Maitra & Alam, submitted to *JCAP*<br>
-  [[arXiv](https://arxiv.org/abs/2611.27151)]
+<div class="section-layout">
+  <nav class="section-nav" aria-label="Publication years">
+    <h2>Browse by year</h2>
+    <ul>
+      {% for year in years %}
+        <li><a href="#year-{{ year.name }}">{{ year.name }}</a></li>
+      {% endfor %}
+    </ul>
+    <a href="{{ ads_profile.url | escape }}">NASA ADS library</a>
+  </nav>
 
-### 2025
-- **The Lyman-α emitter bispectrum as a probe of reionization morphology**  
-  Maitra et al., *MNRAS*, 542, 486–507<br>
-  [[DOI](https://doi.org/10.1093/mnras/staf1262)] [[arXiv](https://arxiv.org/abs/2505.17188)]
-
-### 2024
-- **Parameter estimation from Lyα forest in Fourier space using IMNN**  
-  Maitra et al., *A&A, 690*  
-  [[ADS](https://ui.adsabs.harvard.edu/abs/2024A%26A...690A.154M)] [[arXiv](https://arxiv.org/abs/2404.04327)]
-
-- **Role of ionizing background and feedback on OVI clustering**  
-  Maitra et al., *MNRAS, 530*  
-  [[arXiv](https://arxiv.org/abs/2311.03444)]
-
-### 2023 and earlier (selected)
-- **Higher-order clustering of Lyα forest**, *MemSAIt*  
-  [[arXiv](https://arxiv.org/abs/2312.15761)]
-
-- **Redshift-space 3PCF of the IGM at z < 0.48**, *MNRAS, 509*  
-  [[arXiv](https://arxiv.org/abs/2012.05926)]
-
-- **Clustering of Lyα absorbers: Evolution of IGM**, *MNRAS, 509*  
-  [[arXiv](https://arxiv.org/abs/2107.05651)]
-
-- **2PCF and 3PCF of IGM at z ∼ 2**, *MNRAS, 498*  
-  [[arXiv](https://arxiv.org/abs/2005.05346)]
-
-- **Projected quasar triplets and 3PCF**, *MNRAS, 490*  
-  [[arXiv](https://arxiv.org/abs/1907.02086)]
+  <div class="publication-years">
+    {% for year in years %}
+      <section class="publication-year" aria-labelledby="year-{{ year.name }}">
+        <h2 id="year-{{ year.name }}">{{ year.name }}</h2>
+        <ul class="publication-list" role="list">
+          {% for paper in year.items %}
+            <li id="{{ paper.id }}">
+              <p class="publication-type">{{ paper.type | escape }}</p>
+              <h3 id="{{ paper.id }}-title">{{ paper.title | escape }}</h3>
+              <p class="publication-authors">
+                {%- for author in paper.authors -%}
+                  {%- if author == site.author.name -%}
+                    <strong>{{ author | escape }}</strong>
+                  {%- else -%}
+                    {{ author | escape }}
+                  {%- endif -%}
+                  {%- unless forloop.last %}, {% endunless -%}
+                {%- endfor -%}
+              </p>
+              {% if paper.venue %}<p class="publication-venue">{{ paper.venue | escape }}</p>{% endif %}
+              <div class="project-links">
+                {% if paper.doi %}
+                  <a id="{{ paper.id }}-journal" href="https://doi.org/{{ paper.doi | escape }}" aria-labelledby="{{ paper.id }}-journal {{ paper.id }}-title">Journal</a>
+                {% elsif paper.published_url %}
+                  <a id="{{ paper.id }}-proceedings" href="{{ paper.published_url | escape }}" aria-labelledby="{{ paper.id }}-proceedings {{ paper.id }}-title">Proceedings PDF</a>
+                {% endif %}
+                {% if paper.arxiv %}
+                  <a id="{{ paper.id }}-arxiv" href="https://arxiv.org/abs/{{ paper.arxiv | escape }}" aria-labelledby="{{ paper.id }}-arxiv {{ paper.id }}-title">arXiv</a>
+                {% endif %}
+                {% if paper.ads %}
+                  <a id="{{ paper.id }}-ads" href="{{ paper.ads | escape }}" aria-labelledby="{{ paper.id }}-ads {{ paper.id }}-title">NASA ADS</a>
+                {% endif %}
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+  </div>
+</div>

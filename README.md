@@ -7,5 +7,12 @@ The website includes:
 - Publications and talks
 - Contact details and academic links
 
-Visit the site here: [https://soumak93.github.io](https://soumak93.github.io)
+[Visit the website](https://soumak-maitra.github.io/).
 
+## Build and preview
+
+Run `bundle install` and `bundle exec jekyll serve` from the repository root.
+
+## Updating publications
+
+Edit [`_data/publications.yml`](_data/publications.yml). Use a unique, stable `id`, a quoted `sort_date`, and one of the three types used in the file. Put the authors in publication order and use the article’s issue year when one is assigned. If a preprint is published, update its existing record with the journal details and DOI and retain its arXiv identifier. The page sorts and groups the records automatically.

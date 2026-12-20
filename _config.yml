@@ -40,8 +40,6 @@ include:
   - sitemap.xml  # ✅ Ensure sitemap is included in the build
 
 permalink: /:categories/:title/
-paginate: 5
-paginate_path: /page:num/
 
 defaults:
   - scope:

@@ -1,0 +1,10 @@
+<header class="academic-masthead">
+  <nav id="site-nav" class="site-width academic-nav" aria-label="Primary" tabindex="-1">
+    <a class="academic-brand" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ site.title | escape }}</a>
+    <ul>
+      {% for link in site.data.navigation.main %}
+        <li><a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+</header>
