@@ -5,7 +5,13 @@ permalink: /talks/
 classes: academic-site
 ---
 
-## Selected talks and posters
+## Selected talks, invited lectures, and posters
+
+- **[ML for Cosmological Fields](https://github.com/soumak-maitra/CC2-ML_for_Cosmological_Fields)**<br>
+  *Cosmic Connections II: AI/ML Across Cosmic Scales*, IMSc, Chennai — Sep 2026 · Invited lecture and hands-on sessions
+
+- **Data Handling in Cosmology**<br>
+  *ML4HEP School*, TIFR, Mumbai — May 2026 · Invited lecture
 
 - **"Parameter estimation from Lyman-α forest in Fourier space using IMNN"**  
   *AI/ML Applications in Astronomy & Astrophysics*, IUCAA, Pune — Jan 2025
