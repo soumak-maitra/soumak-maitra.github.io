@@ -20,7 +20,7 @@ header:
     <div class="profile-copy">
       <p class="profile-lead">I use machine learning, statistical inference, and numerical simulations to study large-scale structure, cosmic reionization, and the gas between galaxies.</p>
       <p>I build neural networks that turn sparse, noisy measurements into three-dimensional maps of dark matter or neutral hydrogen. I also use simulated spectra to estimate physical parameters and use higher-order correlations to study patterns in the intergalactic medium.</p>
-      <p>I work in the Department of Theoretical Physics at the Tata Institute of Fundamental Research (TIFR), Mumbai. I previously held a postdoctoral position at INAF–Osservatorio Astronomico di Trieste and completed my PhD in astrophysics at the Inter-University Centre for Astronomy and Astrophysics (IUCAA), Pune.</p>
+      <p>I work in the Department of Theoretical Physics at the <a href="https://www.tifr.res.in/">Tata Institute of Fundamental Research (TIFR)</a>, Mumbai. I previously held a postdoctoral position at <a href="https://www.oats.inaf.it/index.php/en/">INAF–Osservatorio Astronomico di Trieste</a> and completed my PhD in astrophysics at the <a href="https://www.iucaa.in/en/">Inter-University Centre for Astronomy and Astrophysics (IUCAA)</a>, Pune.</p>
       <ul class="profile-links" role="list" aria-label="Scholarly profiles">
         {% for link in site.author.links %}
           <li><a href="{{ link.url | escape }}">{{ link.label | escape }}</a></li>
