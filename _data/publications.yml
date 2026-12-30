@@ -3,6 +3,19 @@
 # Keep sort_date quoted as YYYY, YYYY-MM, or YYYY-MM-DD, with verified precision.
 # Keep IDs stable because the Research page links to them.
 
+- id: warm-dark-matter-proximity-zones
+  sort_date: "2026-12-18"
+  type: Preprint
+  title: "Persistence of Warm Dark Matter Signatures in z = 6 Quasar Proximity Zones in a Photoheated Intergalactic Medium"
+  authors:
+    - Akshat Tripathi
+    - Soumak Maitra
+    - Girish Kulkarni
+    - Matteo Viel
+    - Sindhu Satyavolu
+    - James S. Bolton
+  arxiv: "2612.31493"
+
 - id: torrch-thesan
   sort_date: "2026-12-17"
   type: Preprint

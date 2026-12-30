@@ -37,7 +37,7 @@ lead: "I use quasar spectra and galaxy surveys to ask how matter is distributed 
 
     <h3>TORRCH</h3>
     <p>In the original study, we train a 3D U-Net on mock galaxy surveys from Sherwood-Relics simulations. We use two tracers: galaxies that emit Lyman-α and galaxies selected independently of that emission. Combining the two helps recover the spatial pattern of neutral hydrogen, with reconstruction quality depending on how completely the surveys sample the galaxies.</p>
-    <p>In a separate study, we apply the same trained network to the independent THESAN-1 radiation-hydrodynamical simulation without retraining or recalibration. This tests how well the reconstruction transfers when the simulated gas, galaxies, and ionizing sources are modelled differently.</p>
+    <p>In a separate study, we apply the same trained network to the independent THESAN-1 radiation-hydrodynamical simulation without retraining or recalibration. Reconstructions that combine Lyman-α emitters and ultraviolet-selected galaxies recover the large-scale pattern of neutral hydrogen about as well in THESAN-1 as in Sherwood-Relics, despite differences in how the simulations model gas, galaxies, and ionizing sources.</p>
     <p class="project-links"><a href="{{ '/publications/#torrch' | relative_url }}">Original Sherwood-Relics preprint</a><a href="{{ '/publications/#torrch-thesan' | relative_url }}">THESAN-1 generalisation preprint</a></p>
 
     <h3>Galaxy clustering and the 21-cm forest</h3>
@@ -47,6 +47,10 @@ lead: "I use quasar spectra and galaxy surveys to ask how matter is distributed 
 
   <section class="research-theme" aria-labelledby="inference">
     <h2 id="inference">Inferring the physics of intergalactic gas</h2>
+
+    <h3>Warm dark matter and quasar proximity zones</h3>
+    <p>At redshift 6, much of the Lyman-α forest is opaque, but a quasar’s ionizing radiation lets some light through the surrounding gas. We use simulations to compare how the transmitted flux fluctuates in these proximity zones under warm and cold dark matter models. The warm dark matter models show weaker fluctuations on some scales even after the gas has been heated by ionizing radiation. The size of the effect depends on how ionized the gas was before the quasar turned on.</p>
+    <p class="project-links"><a href="{{ '/publications/#warm-dark-matter-proximity-zones' | relative_url }}">Warm dark matter preprint</a></p>
 
     <h3>Information-maximising neural networks</h3>
     <p>Different thermal histories and cosmologies can leave similar signatures in the Lyman-α forest. We train a network on simulated spectra to compress Fourier-space data into summaries that retain information about the parameters of interest. We compare these parameter estimates with Bayesian constraints from Markov chain Monte Carlo applied to the flux power spectrum. We also test how spectral noise and resolution affect the estimates.</p>
